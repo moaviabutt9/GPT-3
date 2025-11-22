@@ -1,0 +1,499 @@
+html,
+body,
+#root {
+  height: 100%;
+  /* make full height */
+  margin: 0;
+  /* remove default spacing */
+  background-color: black;
+}
+
+
+
+
+.nav-logo {
+  width: 62.56px;
+  height: 16.02px;
+}
+
+.nav-links li {
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.nav-links li:hover {
+  opacity: 0.8;
+}
+
+.sign-in {
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.sign-up-btn {
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 0.5rem 1.5rem;
+}
+
+/* Hamburger */
+.hamburger {
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: rgba(15, 66, 121, 1);
+  padding: 1rem;
+  border-radius: 0 0 10px 10px;
+  z-index: 1000;
+}
+
+.mobile-menu ul li {
+  padding: 0.5rem 0;
+  color: white;
+  cursor: pointer;
+}
+
+.mobile-menu ul li:hover {
+  opacity: 0.8;
+}
+
+.mobile-menu .sign-in,
+.mobile-menu .sign-up-btn {
+  display: block;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+
+/* Header */
+.header-left {
+  max-width: 550px;
+}
+
+.header-title {
+  background: linear-gradient(89.97deg, #AE67FA 1.84%, #F49867 102.67%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  font-size: 2.5rem; /* display-4 size alternative */
+  line-height: 1.2;
+}
+
+.header-text {
+  color: rgba(129, 175, 221, 1);
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+
+.header-right img {
+  max-width: 350px;
+}
+
+.companies-logos img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .header-title {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .header-left {
+    text-align: center;
+  }
+
+  .header-left .d-flex {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .header-right {
+    text-align: center;
+  }
+}
+
+
+
+/* What is GPT-3 */
+.what-is-gpt3 {
+  background-color: rgba(15, 66, 121, 1);
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  border-radius: 10px;
+  padding: 50px;
+}
+
+
+/* Top Row */
+.top-text {
+  max-width: 650px;
+  margin: 0;
+  font-family: Manrope, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 25px;
+  color: rgba(129, 175, 221, 1);
+}
+
+/* Gradient Heading */
+.gradient-heading {
+  max-width: 500px;
+  background: linear-gradient(89.97deg, #AE67FA 1.84%, #F49867 102.67%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0 0 35px 0;
+  font-size: 34px;
+  line-height: 42px;
+}
+
+.explore-text {
+  font-size: 16px;
+  color: rgba(255, 138, 113, 1);
+  margin: 0;
+}
+
+/* Boxes */
+.box {
+  max-width: 300px;
+  margin-bottom: 30px;
+}
+
+.box-line {
+  width: 40px;
+  height: 3px;
+  background: linear-gradient(103deg, #AE67FA, #F49867);
+  margin-bottom: 10px;
+}
+
+.box h3 {
+  margin-bottom: 1rem;
+}
+
+.box p {
+  color: rgba(129,175,221,1);
+}
+
+/* Responsive tweaks */
+@media (max-width: 767px) {
+  .gradient-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .boxes {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+
+
+
+
+
+/* Feature */
+
+.feature-section {
+  margin-top: 80px;
+}
+
+/* Gradient titles */
+.feature-title,
+.feature-title-small {
+  font-family: Manrope;
+  font-weight: 800;
+  background: linear-gradient(90deg, #ae67fa 1.84%, #f49867 102.67%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1.3;
+}
+
+.feature-title {
+  font-size: 34px;
+  max-width: 380px;
+}
+
+.feature-title-small {
+  font-size: 28px;
+  max-width: 380px;
+}
+
+/* Subtext */
+.feature-subtext {
+  color: rgba(255, 138, 113, 1);
+  font-size: 16px;
+  line-height: 30px;
+}
+
+/* Right List */
+.feature-list h3 {
+  color: white;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.feature-list .feature-item {
+  margin-bottom: 30px;
+}
+
+/* The half line above titles */
+.half-line {
+  width: 40px;
+  height: 3px;
+  background: linear-gradient(90deg, #ae67fa, #f49867);
+  margin-bottom: 8px;
+  border-radius: 2px;
+}
+
+.feature-list h3 {
+  font-family: Manrope;
+  font-weight: 800;
+  font-size: 16px;
+  line-height: 22px;
+  max-width: 150px;
+}
+
+
+/* Right Paragraphs */
+.feature-paragraphs p {
+  color: rgba(129, 175, 221, 1);
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Lower section */
+.highlight {
+  color: rgba(113, 229, 255, 1);
+}
+
+.highlight-danger {
+  color: rgba(255, 138, 113, 1);
+}
+
+.feature-desc {
+  color: rgba(129, 175, 221, 1);
+  line-height: 25px;
+  margin: 10px 0 20px 0;
+}
+
+.feature-img {
+  max-width: 300px;
+}
+
+/* Responsive improvements */
+@media (max-width: 768px) {
+  .feature-list,
+  .feature-paragraphs {
+    text-align: center;
+  }
+
+  .feature-list h3,
+  .feature-paragraphs p {
+    margin-bottom: 15px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.register-box {
+  margin-top: 100px;
+  margin-bottom: 50px;
+  width: 100%;
+  max-width: 1400px;
+  min-height: 150px;
+  padding: 30px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #AE67FA 1.84%, #F49867 102.67%);
+}
+
+/* Top small paragraph */
+.register-top-text {
+  max-width: 700px;
+  margin: 0 0 10px 0;
+  font-size: 12px;
+  font-weight: 500;
+  font-family: Manrope;
+}
+
+/* Heading inside */
+.register-heading {
+  font-size: 24px;
+  font-weight: 800;
+  margin: 0;
+  font-family: Manrope;
+  color: black;
+  max-width: 700px;
+}
+
+
+
+
+/* Button */
+.register-btn {
+  padding: 12px 35px;
+  border-radius: 30px;
+  background-color: black;
+  color: white;
+  border: none;
+  font-weight: 700;
+  font-family: Manrope;
+  margin-top: 15px;
+  /* mobile spacing */
+}
+
+/* Desktop button alignment */
+@media (min-width: 768px) {
+  .register-btn {
+    margin-top: 0;
+    align-self: flex-end;
+  }
+}
+
+
+
+
+/* blog section */
+
+.blog-section {
+  padding: 80px 0;   
+}
+
+.blog-heading {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.3;
+  background: linear-gradient(90deg, #ae67fa, #f49867);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  max-width: 520px;
+}
+
+.blog-card {
+  background-color: #042c54;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.blog-card img.blog-img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+}
+
+.big-card img.blog-img {
+  height: 360px;
+}
+
+.blog-content {
+  padding: 20px;
+}
+
+.date {
+  font-family: Manrope;
+  font-size: 12px;
+  margin-bottom: 6px;
+  color: rgba(255, 255, 255, 1);
+}
+
+.big-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+.small-card h4 {
+  font-family: Manrope;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.blog-content a {
+  color: rgba(255, 255, 255, 1);
+  font-size: 12px;
+  opacity: 0.9;
+  text-decoration: none;
+}
+
+.small-card,
+.big-card {
+  font-size: 9px;
+  color: rgba(255, 255, 255, 1);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Footer specific styles */
+footer {
+  background-color: rgba(3, 27, 52, 1);
+  color: white;
+  padding: 60px 20px;
+  font-size: 14px;
+
+}
+
+footer h1 {
+  font-family: Manrope;
+  font-weight: 800;
+  font-size: 34px;
+  line-height: 45px;
+  margin-bottom: 20px;
+  background: linear-gradient(89.97deg, #AE67FA 1.84%, #F49867 102.67%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+footer button {
+  font-family: "Gilroy-Medium";
+  padding: 12px 20px;
+  border: 1px solid #fff;
+  background-color: transparent;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+
+footer ul li {
+  font-family: Gilroy-Medium;
+}
